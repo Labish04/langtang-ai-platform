@@ -1,4 +1,5 @@
 .venv/
+.venv-test/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
@@ -15,3 +16,7 @@ mlartifacts/
 *.tfstate*
 *.tfvars
 *.pem
+
+# Python packaging
+build/
+*.egg-info/
