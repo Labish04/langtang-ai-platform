@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+data/*/*
+!data/*/.gitkeep
+node_modules/
+dist/
+mlruns/
+mlartifacts/
+.terraform/
+*.tfstate*
+*.tfvars
+*.pem
