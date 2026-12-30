@@ -588,3 +588,23 @@ This platform is an experimental research project under development.
 Its outputs require independent scientific validation before use
 in operational hazard forecasting, emergency response or public
 safety decisions.
+
+## Containerized Data Processing
+
+The platform supports containerized temperature observation
+validation and descriptive statistical processing.
+
+The temperature processor provides:
+
+- CSV structure and observation validation.
+- Descriptive temperature statistics.
+- Read-only access to raw observations.
+- Explicit output overwrite protection.
+- Independent command-line execution.
+- Non-root container execution.
+
+See the [Docker processing documentation](infrastructure/docker/README.md)
+for build instructions, input requirements and execution examples.
+
+The current example uses synthetic observations for development
+and verification.

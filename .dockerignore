@@ -1,0 +1,15 @@
+# Exclude everything by default
+**
+
+# Infrastructure
+!infrastructure/
+!infrastructure/docker/
+!infrastructure/docker/temperature-processor.Dockerfile
+
+# Temperature processing source
+!data-platform/
+!data-platform/processing/
+!data-platform/processing/temperature_statistics.py
+
+# Docker build configuration
+!.dockerignore
